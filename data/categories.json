@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Design",
+    "slug": "design",
+    "description": "Design principles and best practices",
+    "postCount": 1
+  },
+  {
+    "id": "2",
+    "name": "Strategy",
+    "slug": "strategy",
+    "description": "Business and project strategy insights",
+    "postCount": 1
+  },
+  {
+    "id": "3",
+    "name": "Technology",
+    "slug": "technology",
+    "description": "Latest tech trends and innovations",
+    "postCount": 0
+  },
+  {
+    "id": "4",
+    "name": "UX Design",
+    "slug": "ux-design",
+    "description": "User experience design methodologies",
+    "postCount": 0
+  }
+]

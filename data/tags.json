@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "name": "Design",
+    "slug": "design",
+    "postCount": 1
+  },
+  {
+    "id": "2",
+    "name": "Simplicity",
+    "slug": "simplicity",
+    "postCount": 1
+  },
+  {
+    "id": "3",
+    "name": "UX",
+    "slug": "ux",
+    "postCount": 1
+  },
+  {
+    "id": "4",
+    "name": "Communication",
+    "slug": "communication",
+    "postCount": 1
+  },
+  {
+    "id": "5",
+    "name": "Strategy",
+    "slug": "strategy",
+    "postCount": 1
+  },
+  {
+    "id": "6",
+    "name": "Leadership",
+    "slug": "leadership",
+    "postCount": 1
+  }
+]
